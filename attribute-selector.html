@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attribute Selector</title>
+    <style>
+        input{
+            background-color: yellow;
+            /* it will color all the input field  */
+        }
+        input[type="email"]{
+            background-color: aqua;
+            border: 2px solid rgb(185, 115, 10);
+        }
+        a[href]{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <h2>CSS Attribute selector</h2>
+    <form>
+        <input type="text" placeholder="Enter Your Name">
+        <input type="password" placeholder="Enter Your Password">
+        <input type="email" placeholder="Enter Your Email">
+    </form>
+
+    <div>
+        <a href="https://www.google.com">Google</a>
+        <a>Facebook</a>
+        <a href="https://www.youtube.com">Youtube</a>
+    </div>
+</body>
+</html>
